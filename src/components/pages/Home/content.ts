@@ -1,11 +1,12 @@
 export type Locale = 'pt-BR' | 'en'
 
-export const PORTFOLIO_LINKS: Record<'email' | 'emailAddress' | 'linkedin' | 'github' | 'treevo' | 'vizenda', string> = {
+export const PORTFOLIO_LINKS: Record<'email' | 'emailAddress' | 'linkedin' | 'github' | 'treevo' | 'qualCompensa' | 'vizenda', string> = {
   email: 'mailto:giovanni.mota01@gmail.com',
   emailAddress: 'giovanni.mota01@gmail.com',
   linkedin: 'https://www.linkedin.com/in/giovanni-mota/',
   github: 'https://github.com/giovannimota',
   treevo: 'https://treevo-web.vercel.app/',
+  qualCompensa: 'https://qual-compensa-app.vercel.app/',
   vizenda: ''
 } as const
 
@@ -44,14 +45,20 @@ export const PORTFOLIO_CONTENT = {
         technologies: ['Next.js', 'React', 'TypeScript'], linkLabel: 'Visitar o Treevo',
         visualAlt: 'Logo Treevo, uma árvore que representa raízes e conexões familiares.'
       },
+      qualCompensa: {
+        name: 'Qual compensa?', category: 'PWA · Comparação de preços',
+        description: 'Um app para comparar o preço por peso, volume ou unidades e descobrir qual produto compensa. A comparação também funciona offline após a primeira visita online.',
+        technologies: ['Next.js', 'React', 'TypeScript', 'PWA'],
+        visualAlt: 'Ícone do app Qual compensa?, com duas barras de alturas diferentes.'
+      },
       vizenda: {
         name: 'Vizenda', category: 'Aplicação mobile · Produto digital',
         description: 'Uma aplicação de gestão condominial que reúne serviços, comunicação e funcionalidades do dia a dia dos moradores em uma experiência mobile.',
-        technologies: ['React Native', 'Expo', 'Mobile'], linkLabel: 'Projeto em destaque',
+        technologies: ['React Native', 'Expo', 'Mobile'], status: 'Em breve',
         visualAlt: 'Composição gráfica abstrata inspirada em conexões residenciais.'
       },
-      visit: 'Abrir projeto', projectNumber: 'Projeto',
-      visualWords: ['Memórias de geração em geração', 'Conexões para o dia a dia']
+      visit: 'Abrir projeto', openApp: 'Abrir o app',
+      visualWords: ['Memórias de geração em geração', 'Compare pelo melhor custo por unidade', 'Conexões para o dia a dia']
     },
     experience: {
       eyebrow: '02 / Trajetória', title: 'Engenharia com visão de produto.',
@@ -122,14 +129,20 @@ export const PORTFOLIO_CONTENT = {
         technologies: ['Next.js', 'React', 'TypeScript'], linkLabel: 'Visit Treevo',
         visualAlt: 'Treevo logo, a tree representing roots and family connections.'
       },
+      qualCompensa: {
+        name: 'Qual compensa?', category: 'PWA · Price comparison',
+        description: 'An app for comparing unit prices by weight, volume, or quantity to see which product offers better value. Comparisons also work offline after the first online visit.',
+        technologies: ['Next.js', 'React', 'TypeScript', 'PWA'],
+        visualAlt: 'Qual compensa? app icon with two bars at different heights.'
+      },
       vizenda: {
         name: 'Vizenda', category: 'Mobile application · Digital product',
         description: 'A condominium management application bringing resident services, communication, and everyday features together in a single mobile experience.',
-        technologies: ['React Native', 'Expo', 'Mobile'], linkLabel: 'Featured project',
+        technologies: ['React Native', 'Expo', 'Mobile'], status: 'Coming soon',
         visualAlt: 'Abstract graphic inspired by residential connections.'
       },
-      visit: 'Open project', projectNumber: 'Project',
-      visualWords: ['Stories across generations', 'Connections for everyday life']
+      visit: 'Visit project', openApp: 'Open the app',
+      visualWords: ['Stories across generations', 'Compare cost per unit', 'Connections for everyday life']
     },
     experience: {
       eyebrow: '02 / Experience', title: 'Engineering with product thinking.',
